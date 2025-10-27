@@ -1,0 +1,127 @@
+/* Variables de color para un tema mágico */
+:root {
+    --color-bg: #1e1e1e;       /* Gris muy oscuro, casi negro */
+    --color-primary: #ffd700;  /* Dorado (Gold) */
+    --color-secondary: #5a0000; /* Granate (Gryffindor) */
+    --color-text: #f0f0f0;     /* Blanco suave */
+    --color-card-bg: #333333;  /* Gris oscuro para las tarjetas */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Cinzel', serif; /* Fuente elegante y temática */
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 5px solid var(--color-primary);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Controles (Búsqueda) --- */
+.controls {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#searchInput {
+    padding: 10px;
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid var(--color-primary);
+    border-radius: 5px;
+    background-color: var(--color-card-bg);
+    color: var(--color-text);
+    font-size: 1em;
+}
+
+/* --- Cuadrícula de Tarjetas --- */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* --- Diseño de Tarjeta (Card) --- */
+.character-card {
+    background-color: var(--color-card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.character-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+}
+
+.card-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.card-info h2 {
+    color: var(--color-primary);
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    border-bottom: 1px dashed var(--color-primary);
+    padding-bottom: 5px;
+}
+
+.card-info p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.card-info strong {
+    color: var(--color-primary);
+}
+
+/* Mensaje de carga */
+.loading-message {
+    grid-column: 1 / -1; /* Ocupa todo el ancho */
+    text-align: center;
+    font-size: 1.5em;
+    padding: 50px;
+    color: var(--color-primary);
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: var(--color-secondary);
+    color: var(--color-text);
+    margin-top: 30px;
+    font-size: 0.8em;
+}
